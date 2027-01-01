@@ -1,6 +1,6 @@
 # shadcn drift report
 
-Generated: 2026-12-01T20:07:11.572Z
+Generated: 2027-01-01T10:28:28.331Z
 
 Tracks how far TAC's @tac primitives have diverged from the upstream shadcn 4.7.0 registry. Run by the `shadcn-drift-check` GitHub Actions cron.
 
